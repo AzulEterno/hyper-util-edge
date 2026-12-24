@@ -1,8 +1,8 @@
 # hyper-util-edge: purpose and attribution
 
 This repository is an independent development fork of
-[hyper-util](https://github.com/hyperium/hyper-util), starting from upstream
-0.1.21. Its purpose is to evaluate and carry selected fixes and improvements
+[hyper-util](https://github.com/hyperium/hyper-util), based on upstream
+0.1.22. Its purpose is to evaluate and carry selected fixes and improvements
 while we eagerly wait for them to land upstream and appear in official releases.
 
 We do not want to take credit for the upstream project or for fixes written by
@@ -42,3 +42,8 @@ apply. A checked target must be between 32786 and
 DATA frame and copies those payloads into the batch; other frame sizes retain
 the upstream path. The target is not a total connection memory limit. Peer
 frame sizes, flow control and flush ownership remain unchanged.
+
+## HTTP/2 WebTransport
+
+Forward the HTTP/2 server opt-in through the automatic connection builder.
+Keep this edge API until upstream has equivalent settings negotiation.
