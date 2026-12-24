@@ -1034,6 +1034,13 @@ impl<E> Http2Builder<'_, E> {
         self
     }
 
+    /// Advertise extended CONNECT and SETTINGS_WT_ENABLED (draft-ietf-webtrans-http2-16).
+    /// The application must handle the `webtransport` protocol and capsule stream.
+    pub fn enable_webtransport(&mut self) -> &mut Self {
+        self.inner.http2.enable_webtransport();
+        self
+    }
+
     /// Sets the max size of received header frames.
     ///
     /// Default is currently ~16MB, but may change.

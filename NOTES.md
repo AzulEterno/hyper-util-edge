@@ -42,3 +42,8 @@ apply. A checked target must be between 32786 and
 DATA frame and copies those payloads into the batch; other frame sizes retain
 the upstream path. The target is not a total connection memory limit. Peer
 frame sizes, flow control and flush ownership remain unchanged.
+
+## HTTP/2 WebTransport
+
+Forward the HTTP/2 server opt-in through the automatic connection builder.
+Keep this edge API until upstream has equivalent settings negotiation.
